@@ -1,0 +1,31 @@
+# Environment Variables (Secrets)
+.env
+
+# Python Cache & Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Streamlit Local Configurations
+.streamlit/
+
+# OS-generated files
+Thumbs.db
+db.sqlite3
+Ehthumbs.db
+desktop.ini
